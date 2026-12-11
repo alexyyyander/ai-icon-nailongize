@@ -1,91 +1,85 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Nailong-style Antigravity icon">
   <defs>
-    <radialGradient id="body" cx="34%" cy="18%" r="92%">
+    <radialGradient id="skin" gradientUnits="userSpaceOnUse" cx="74" cy="40" r="215">
       <stop offset="0" stop-color="#FFFDF0"/>
-      <stop offset=".28" stop-color="#FFED9F"/>
+      <stop offset=".3" stop-color="#FFED9F"/>
       <stop offset=".62" stop-color="#F7D555"/>
-      <stop offset=".86" stop-color="#EDC13E"/>
-      <stop offset="1" stop-color="#DBA52A"/>
+      <stop offset=".87" stop-color="#DBA52A"/>
+      <stop offset="1" stop-color="#C9921D"/>
     </radialGradient>
-    <radialGradient id="ao" cx="46%" cy="30%" r="78%">
+    <radialGradient id="ao" cx="44%" cy="26%" r="85%">
       <stop offset="0" stop-color="#8F6A12" stop-opacity="0"/>
-      <stop offset=".62" stop-color="#8F6A12" stop-opacity="0"/>
-      <stop offset=".86" stop-color="#8F6A12" stop-opacity=".16"/>
-      <stop offset="1" stop-color="#7C5A0C" stop-opacity=".42"/>
+      <stop offset=".54" stop-color="#8F6A12" stop-opacity="0"/>
+      <stop offset=".84" stop-color="#8F6A12" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#7C5A0C" stop-opacity=".55"/>
     </radialGradient>
-    <linearGradient id="arm" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFEC9C"/>
-      <stop offset=".55" stop-color="#F2CB4A"/>
-      <stop offset="1" stop-color="#D29C1E"/>
+    <linearGradient id="arm" gradientUnits="userSpaceOnUse" x1="0" y1="124" x2="0" y2="176">
+      <stop offset="0" stop-color="#FFEFA6"/>
+      <stop offset=".45" stop-color="#F6D35A"/>
+      <stop offset=".78" stop-color="#E3B133"/>
+      <stop offset="1" stop-color="#C9921D"/>
     </linearGradient>
-    <radialGradient id="legs" cx="42%" cy="30%" r="80%">
-      <stop offset="0" stop-color="#FBE183"/>
-      <stop offset=".7" stop-color="#EABF3B"/>
-      <stop offset="1" stop-color="#D6A124"/>
-    </radialGradient>
+    <linearGradient id="arm2" gradientUnits="userSpaceOnUse" x1="0" y1="130" x2="0" y2="176">
+      <stop offset="0" stop-color="#F6D35A"/>
+      <stop offset=".5" stop-color="#E7B837"/>
+      <stop offset="1" stop-color="#BC8616"/>
+    </linearGradient>
     <radialGradient id="eye" cx="35%" cy="28%" r="80%">
       <stop offset="0" stop-color="#4A3A1C"/>
       <stop offset=".55" stop-color="#221807"/>
-      <stop offset="1" stop-color="#0B0702"/>
+      <stop offset="1" stop-color="#120C04"/>
     </radialGradient>
     <radialGradient id="blush" cx="50%" cy="50%" r="50%">
       <stop offset="0" stop-color="#F2A548" stop-opacity=".55"/>
       <stop offset="1" stop-color="#F2A548" stop-opacity="0"/>
     </radialGradient>
-    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
-      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#7A5608" flood-opacity=".38"/>
-    </filter>
-    <filter id="blur4" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="4"/>
-    </filter>
-    <filter id="blur10" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="10"/>
-    </filter>
-    <filter id="blur18" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="18"/>
-    </filter>
+    <filter id="blur2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2.2"/></filter>
+    <filter id="blur6" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="blur9" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="9"/></filter>
+    <clipPath id="bodyClip"><path d="M128 62C104 62 84 80 80 104 76 124 60 142 56 164 50 192 84 218 128 218 172 218 206 192 200 164 196 142 180 124 176 104 172 80 152 62 128 62Z"/></clipPath>
   </defs>
 
-  <!-- contact shadow -->
-  <ellipse cx="128" cy="236" rx="78" ry="10" fill="#5C4206" opacity=".45" filter="url(#blur10)"/>
+  <ellipse cx="128" cy="234" rx="86" ry="10" fill="#5C4206" opacity=".42" filter="url(#blur9)"/>
 
-  <!-- haunches -->
-  <g filter="url(#soft)">
-    <ellipse cx="93" cy="214" rx="43" ry="29" fill="url(#legs)"/>
-    <ellipse cx="163" cy="214" rx="43" ry="29" fill="url(#legs)"/>
+  <!-- splayed legs -->
+  <g stroke="url(#skin)" stroke-width="36" stroke-linecap="round" fill="none">
+    <path d="M114 202 58 216"/>
+    <path d="M142 202 198 216"/>
   </g>
-  <ellipse cx="93" cy="204" rx="24" ry="10" fill="#FFF3B4" opacity=".35" filter="url(#blur4)"/>
-  <ellipse cx="163" cy="204" rx="24" ry="10" fill="#FFF3B4" opacity=".35" filter="url(#blur4)"/>
-  <path d="M128 194c0 14-5 28-10 40" stroke="#B98A17" stroke-width="5" stroke-linecap="round" opacity=".3" fill="none" filter="url(#blur4)"/>
-  <path d="M128 194c0 14 5 28 10 40" stroke="#B98A17" stroke-width="5" stroke-linecap="round" opacity=".3" fill="none" filter="url(#blur4)"/>
+  <ellipse cx="52" cy="220" rx="16" ry="9" fill="#C9921D" opacity=".25" filter="url(#blur2)"/>
+  <ellipse cx="204" cy="220" rx="16" ry="9" fill="#C9921D" opacity=".25" filter="url(#blur2)"/>
 
-  <!-- body -->
-  <path id="antigravity-body" d="M128 28c-28 0-47 18-50 44-2 16-8 32-8 54 0 38 25 66 58 66s58-28 58-66c0-22-6-38-8-54-3-26-22-44-50-44z" fill="url(#body)" filter="url(#soft)"/>
-  <path d="M128 28c-28 0-47 18-50 44-2 16-8 32-8 54 0 38 25 66 58 66s58-28 58-66c0-22-6-38-8-54-3-26-22-44-50-44z" fill="url(#ao)"/>
-  <!-- rim light -->
-  <path d="M88 62c-6 18-10 38-10 62" stroke="#FFFBE0" stroke-width="6" stroke-linecap="round" opacity=".5" fill="none" filter="url(#blur4)"/>
-  <!-- broad sheen -->
-  <ellipse cx="103" cy="66" rx="36" ry="24" fill="#FFFFFF" opacity=".35" filter="url(#blur18)"/>
-  <ellipse cx="100" cy="58" rx="15" ry="8" fill="#FFFFFF" opacity=".8" filter="url(#blur4)"/>
+  <!-- squat pear body -->
+  <path d="M128 62C104 62 84 80 80 104 76 124 60 142 56 164 50 192 84 218 128 218 172 218 206 192 200 164 196 142 180 124 176 104 172 80 152 62 128 62Z" fill="url(#skin)"/>
+  <path d="M128 62C104 62 84 80 80 104 76 124 60 142 56 164 50 192 84 218 128 218 172 218 206 192 200 164 196 142 180 124 176 104 172 80 152 62 128 62Z" fill="url(#ao)"/>
 
-  <!-- crossed arms -->
-  <g stroke-linecap="round" fill="none">
-    <path d="M78 146c26 16 66 20 94 12" stroke="#B98A17" stroke-width="30" opacity=".5" filter="url(#soft)" transform="translate(0 4)"/>
-    <path d="M78 146c26 16 66 20 94 12" stroke="url(#arm)" stroke-width="27"/>
-    <path d="M174 144c-24 18-64 26-94 20" stroke="#B98A17" stroke-width="28" opacity=".55" filter="url(#soft)" transform="translate(0 5)"/>
-    <path d="M174 144c-24 18-64 26-94 20" stroke="#F6D45C" stroke-width="26"/>
+  <!-- broad top light + left rim -->
+  <g clip-path="url(#bodyClip)">
+    <ellipse cx="103" cy="94" rx="36" ry="26" fill="#FFFFFF" opacity=".3" filter="url(#blur6)"/>
+    <ellipse cx="98" cy="78" rx="14" ry="7" fill="#FFFFFF" opacity=".72" filter="url(#blur2)"/>
+    <path d="M86 80C79 98 76 118 70 138" stroke="#FFF6C8" stroke-width="7" stroke-linecap="round" fill="none" opacity=".45" filter="url(#blur2)"/>
   </g>
-  <ellipse cx="180" cy="157" rx="14" ry="12" fill="url(#arm)" filter="url(#soft)"/>
-  <ellipse cx="76" cy="164" rx="13" ry="11" fill="url(#arm)" filter="url(#soft)"/>
+
+  <!-- crossed arms: two bold bands, each hand tucked under the other -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M78 140 178 161" stroke="url(#arm2)" stroke-width="26"/>
+    <path d="M182 136 76 163" stroke="#7C5A0C" stroke-width="28" opacity=".55" transform="translate(1 4)" filter="url(#blur2)"/>
+    <path d="M182 136 76 163" stroke="url(#arm)" stroke-width="26"/>
+    <path d="M178 130 142 140" stroke="#FFEFA6" stroke-width="6" opacity=".5" filter="url(#blur2)"/>
+  </g>
+
+  <!-- belly volume -->
+  <ellipse cx="128" cy="196" rx="44" ry="20" fill="#FFF3B4" opacity=".22" filter="url(#blur6)"/>
+  <ellipse cx="128" cy="172" rx="60" ry="10" fill="#8F6A12" opacity=".2" filter="url(#blur6)"/>
 
   <!-- face -->
-  <ellipse cx="91" cy="104" rx="14" ry="9" fill="url(#blush)"/>
-  <ellipse cx="165" cy="104" rx="14" ry="9" fill="url(#blush)"/>
-  <ellipse cx="108" cy="86" rx="7" ry="8.6" fill="url(#eye)"/>
-  <ellipse cx="148" cy="86" rx="7" ry="8.6" fill="url(#eye)"/>
-  <circle cx="105.8" cy="83" r="2.5" fill="#FFFDF4"/>
-  <circle cx="145.8" cy="83" r="2.5" fill="#FFFDF4"/>
-  <circle cx="110" cy="89.5" r="1.1" fill="#FFFDF4" opacity=".8"/>
-  <circle cx="150" cy="89.5" r="1.1" fill="#FFFDF4" opacity=".8"/>
-  <path d="M120 104c4.5 5 11 5 15.5 0" stroke="#4A3109" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+  <ellipse cx="86" cy="122" rx="15" ry="9" fill="url(#blush)"/>
+  <ellipse cx="170" cy="122" rx="15" ry="9" fill="url(#blush)"/>
+  <ellipse cx="106" cy="98" rx="8.2" ry="9.8" fill="url(#eye)"/>
+  <ellipse cx="150" cy="98" rx="8.2" ry="9.8" fill="url(#eye)"/>
+  <circle cx="103.2" cy="94" r="3.2" fill="#FFFDF4"/>
+  <circle cx="147.2" cy="94" r="3.2" fill="#FFFDF4"/>
+  <circle cx="111" cy="102.6" r="1.5" fill="#FFFDF4" opacity=".85"/>
+  <circle cx="155" cy="102.6" r="1.5" fill="#FFFDF4" opacity=".85"/>
+  <path d="M119 116c5.5 6 12.5 6 18 0" stroke="#4A3109" stroke-width="4" stroke-linecap="round" fill="none"/>
 </svg>
