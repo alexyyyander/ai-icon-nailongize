@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Icon Nailonglize — 预览</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0d0c09;
+        --card: #181510;
+        --line: #2c261a;
+        --text: #f7eed7;
+        --muted: #a2957a;
+        --accent: #f3ce4e;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font: 15px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif;
+        color: var(--text);
+        background:
+          radial-gradient(60rem 30rem at 70% -10%, #3a2f16 0%, transparent 60%),
+          var(--bg);
+        display: grid;
+        place-items: center;
+        padding: 48px 24px;
+      }
+      main { width: min(920px, 100%); }
+      h1 { font-size: clamp(26px, 4vw, 40px); margin: 0 0 8px; letter-spacing: -0.02em; }
+      h1 em { color: var(--accent); font-style: normal; }
+      .lede { color: var(--muted); margin: 0 0 40px; }
+      .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+      @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+      figure {
+        margin: 0;
+        background: linear-gradient(180deg, #1d1911, var(--card));
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 28px 20px 20px;
+        display: grid;
+        justify-items: center;
+        gap: 6px;
+      }
+      figure img { width: 176px; height: 176px; display: block; }
+      figcaption { font-weight: 600; font-size: 17px; }
+      figure small { color: var(--muted); font-size: 12.5px; }
+      .tabs {
+        margin-top: 40px;
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .tab {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: #1e1a12;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 7px 14px 7px 8px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      .tab img { width: 22px; height: 22px; border-radius: 6px; background: #fff9e4; }
+      .note { margin-top: 36px; color: #6f6551; font-size: 12.5px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>AI Icon <em>Nailonglize</em></h1>
+      <p class="lede">把 AI 工具的图标换成奶龙。装个扩展，喝口水，回来看见一窝团子。</p>
+
+      <div class="grid">
+        <figure>
+          <img src="icons/nailong-antigravity.svg" alt="奶龙版 Antigravity" />
+          <figcaption>Antigravity</figcaption>
+          <small>抱臂盘腿，稳如泰山</small>
+        </figure>
+        <figure>
+          <img src="icons/nailong-chatgpt.svg" alt="奶龙版 ChatGPT" />
+          <figcaption>ChatGPT</figcaption>
+          <small>把自己拧成三叶结</small>
+        </figure>
+        <figure>
+          <img src="icons/nailong-claude.svg" alt="奶龙版 Claude" />
+          <figcaption>Claude</figcaption>
+          <small>转身，屁股上开花</small>
+        </figure>
+      </div>
+
+      <div class="tabs">
+        <span class="tab"><img src="icons/nailong-antigravity.svg" alt="" />Antigravity</span>
+        <span class="tab"><img src="icons/nailong-chatgpt.svg" alt="" />ChatGPT</span>
+        <span class="tab"><img src="icons/nailong-claude.svg" alt="" />Claude — New chat</span>
+      </div>
+
+      <p class="note">非官方粉丝二创，与 Anthropic / OpenAI / Google 无关。</p>
+    </main>
+  </body>
+</html>

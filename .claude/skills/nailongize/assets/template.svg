@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Nailong base template">
+  <defs>
+    <!-- 主渐变：光源左上 -->
+    <radialGradient id="body" cx="40%" cy="24%" r="88%">
+      <stop offset="0" stop-color="#FFF7C2"/>
+      <stop offset=".45" stop-color="#FBDF78"/>
+      <stop offset="1" stop-color="#E4B62F"/>
+    </radialGradient>
+    <radialGradient id="belly" cx="50%" cy="46%" r="62%">
+      <stop offset="0" stop-color="#FFFBDF" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#FFFBDF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8DB70"/>
+      <stop offset="1" stop-color="#DCA824"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#8A6508" flood-opacity=".28"/>
+    </filter>
+  </defs>
+
+  <!-- 地面阴影 -->
+  <ellipse cx="128" cy="236" rx="84" ry="11" fill="#000" opacity=".13"/>
+
+  <!-- 身体：梨形，头身一体。改姿势时优先调整这条 path -->
+  <path d="M128 30c-28 0-47 18-50 44-2 16-8 32-8 54 0 38 25 66 58 66s58-28 58-66c0-22-6-38-8-54-3-26-22-44-50-44z" fill="url(#body)"/>
+  <path d="M128 30c-28 0-47 18-50 44-2 16-8 32-8 54 0 38 25 66 58 66s58-28 58-66c0-22-6-38-8-54-3-26-22-44-50-44z" fill="url(#belly)"/>
+  <ellipse cx="111" cy="60" rx="24" ry="15" fill="#fff" opacity=".2"/>
+
+  <!-- 手臂：stroke + 圆头，渐变加阴影 -->
+  <path d="M82 150c18-10 74-10 92 0" stroke="url(#arm)" stroke-width="26" stroke-linecap="round" fill="none" filter="url(#soft)"/>
+
+  <!-- 五官 -->
+  <ellipse cx="108" cy="88" rx="6.4" ry="7.8" fill="#241A08"/>
+  <ellipse cx="148" cy="88" rx="6.4" ry="7.8" fill="#241A08"/>
+  <circle cx="106" cy="85" r="2.1" fill="#fff"/>
+  <circle cx="146" cy="85" r="2.1" fill="#fff"/>
+  <path d="M121 105c4 5 10 5 14 0" stroke="#33230A" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <ellipse cx="92" cy="102" rx="9" ry="5" fill="#E7922F" opacity=".3"/>
+  <ellipse cx="164" cy="102" rx="9" ry="5" fill="#E7922F" opacity=".3"/>
+</svg>
